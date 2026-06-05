@@ -1,0 +1,20 @@
+name: ZoomPen
+options:
+  bundleIdPrefix: com.presentit
+  developmentLanguage: en
+targets:
+  ZoomPen:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - ZoomPen
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.presentit.ZoomPen
+      MACOSX_DEPLOYMENT_TARGET: "14.0"
+      SWIFT_VERSION: "6.0"
+      INFOPLIST_FILE: ZoomPen/Info.plist
+      ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+      CODE_SIGN_IDENTITY: "-"
+      DEVELOPMENT_TEAM: ""
+      CODE_SIGN_STYLE: Automatic

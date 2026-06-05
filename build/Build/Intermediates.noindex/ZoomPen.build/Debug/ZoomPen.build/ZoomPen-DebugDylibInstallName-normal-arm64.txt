@@ -1,0 +1,1 @@
+@rpath/ZoomPen.debug.dylib
