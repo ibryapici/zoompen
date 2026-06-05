@@ -1,0 +1,29 @@
+# Xcode Build Artifacts
+build/
+DerivedData/
+*.moved-aside
+*.xcuserstate
+
+# Xcode User Settings
+xcuserdata/
+*.xcuserdatad
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/xcschemes/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/xcshareddata/xcschemes/
+
+# XcodeGen Generated Projects (regenerated via xcodegen)
+*.xcodeproj/
+
+# Swift Package Manager
+.swiftpm/
+.build/
+
+# macOS system files
+.DS_Store
+*.icloud
+
+# Temporary files
+*.swp
+*~
+*.log

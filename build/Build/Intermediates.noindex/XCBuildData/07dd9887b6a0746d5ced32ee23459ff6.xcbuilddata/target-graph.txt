@@ -1,2 +1,0 @@
-Target dependency graph (1 target)
-Target 'ZoomPen' in project 'ZoomPen' (no dependencies)
